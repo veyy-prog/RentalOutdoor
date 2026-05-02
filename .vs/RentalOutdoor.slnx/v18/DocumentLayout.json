@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC94A43-ADE4-69CE-147A-3684FCF2EEDF}|RentalOutdoor\\RentalOutdoor.csproj|c:\\users\\lenovo\\source\\repos1\\rentaloutdoor\\rentaloutdoor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC94A43-ADE4-69CE-147A-3684FCF2EEDF}|RentalOutdoor\\RentalOutdoor.csproj|solutionrelative:rentaloutdoor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC94A43-ADE4-69CE-147A-3684FCF2EEDF}|RentalOutdoor\\RentalOutdoor.csproj|c:\\users\\lenovo\\source\\repos1\\rentaloutdoor\\rentaloutdoor\\formtransaksi1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC94A43-ADE4-69CE-147A-3684FCF2EEDF}|RentalOutdoor\\RentalOutdoor.csproj|solutionrelative:rentaloutdoor\\formtransaksi1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4E191-B28E-4007-8C08-11BF7D6C28D1}|RentalOutdoor\\RentalOutdoor.csproj|C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\rentaloutdoor\\forminput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45F4E191-B28E-4007-8C08-11BF7D6C28D1}|RentalOutdoor\\RentalOutdoor.csproj|solutionrelative:rentaloutdoor\\forminput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC94A43-ADE4-69CE-147A-3684FCF2EEDF}|RentalOutdoor\\RentalOutdoor.csproj|c:\\users\\lenovo\\source\\repos1\\rentaloutdoor\\rentaloutdoor\\forminput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC94A43-ADE4-69CE-147A-3684FCF2EEDF}|RentalOutdoor\\RentalOutdoor.csproj|solutionrelative:rentaloutdoor\\forminput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC94A43-ADE4-69CE-147A-3684FCF2EEDF}|RentalOutdoor\\RentalOutdoor.csproj|c:\\users\\lenovo\\source\\repos1\\rentaloutdoor\\rentaloutdoor\\formtransaksi1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC94A43-ADE4-69CE-147A-3684FCF2EEDF}|RentalOutdoor\\RentalOutdoor.csproj|solutionrelative:rentaloutdoor\\formtransaksi1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F4E191-B28E-4007-8C08-11BF7D6C28D1}|RentalOutdoor\\RentalOutdoor.csproj|C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\rentaloutdoor\\formtransaksi1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45F4E191-B28E-4007-8C08-11BF7D6C28D1}|RentalOutdoor\\RentalOutdoor.csproj|solutionrelative:rentaloutdoor\\formtransaksi1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormTransaksi1.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\FormTransaksi1.cs",
+              "RelativeDocumentMoniker": "RentalOutdoor\\FormTransaksi1.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\FormTransaksi1.cs",
+              "RelativeToolTip": "RentalOutdoor\\FormTransaksi1.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAABMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T01:36:08.509Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\Program.cs",
+              "RelativeDocumentMoniker": "RentalOutdoor\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\Program.cs",
+              "RelativeToolTip": "RentalOutdoor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T03:24:12.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormTransaksi1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\FormTransaksi1.Designer.cs",
+              "RelativeDocumentMoniker": "RentalOutdoor\\FormTransaksi1.Designer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\FormTransaksi1.Designer.cs",
+              "RelativeToolTip": "RentalOutdoor\\FormTransaksi1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T01:26:52.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormInput.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\FormInput.cs",
+              "RelativeDocumentMoniker": "RentalOutdoor\\FormInput.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\FormInput.cs",
+              "RelativeToolTip": "RentalOutdoor\\FormInput.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAA0wCcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T02:04:38.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormInput.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\FormInput.cs",
+              "RelativeDocumentMoniker": "RentalOutdoor\\FormInput.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\FormInput.cs [Design]",
+              "RelativeToolTip": "RentalOutdoor\\FormInput.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T02:04:32.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormTransaksi1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\FormTransaksi1.cs",
+              "RelativeDocumentMoniker": "RentalOutdoor\\FormTransaksi1.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos1\\RentalOutdoor\\RentalOutdoor\\FormTransaksi1.cs [Design]",
+              "RelativeToolTip": "RentalOutdoor\\FormTransaksi1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T01:12:52.311Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
